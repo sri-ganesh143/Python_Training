@@ -1,1 +1,52 @@
+DAY 02:
+-------
+
+14. Shopping Bill Calculator
+
+price1 = float(input())
+price2 = float(input())
+total = price1 + price2
+higher = max(price1, price2)
+lower = min(price1, price2)
+print(total)
+print(higher)
+print(lower)
+
+-----------------------------------------------------------------------------
+
+15. Student Mark Percentage
+
+marks = float(input())
+total_marks = float(input())
+percentage = (marks / total_marks) * 100
+print(f"{percentage:.2f}")
+
+-----------------------------------------------------------------------------
+
+16. Room Flooring Calculator
+
+length = float(input())
+width = float(input())
+area = length * width
+perimeter = 2 * (length + width)
+print(f"{area:.2f}")
+print(f"{perimeter:.2f}")
+
+----------------------------------------------------------------------------
+
+17. Delivery Distance Calculator
+
+distance = float(input())
+print(int(distance))
+
+----------------------------------------------------------------------------
+
+18.Packaging Calculator
+
+items = int(input())
+capacity = int(input())
+boxes = (items + capacity - 1) // capacity
+print(boxes)
+
+----------------------------------------------------------------------------
 
