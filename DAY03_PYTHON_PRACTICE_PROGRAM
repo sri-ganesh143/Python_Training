@@ -1,0 +1,122 @@
+19.
+pur=int(input("amount:"))
+dis=0
+if pur >10000:
+    dis=pur * 0.2
+    print(dis)
+elif pur > 5000 and pur < 10000:
+    dis=pur *0.1
+    print(dis)
+elif pur > 2000 and pur < 5000:
+    dis = pur * 0.05
+    print(dis)
+else:
+    print("no discount provided:")
+
+--------------------------------------------------------------------------------
+
+20.
+m1=int(input("mark:"))
+m2=int(input("mark:"))
+m3=int(input("mark:"))
+m4=int(input("mark:"))
+m5=int(input("mark:"))
+tot=m1+m2+m3+m4+m5
+m=tot/5
+if m>=90 and m<=100:
+    print("grade A")
+elif m>=80 and m<=89:
+    print("grade B")
+elif m>=70 and m<=79:
+    print("grade C")
+elif m>=60 and m<=69:
+    print("grade D")
+elif m>=50 and m<=59:
+    print("grade E")
+else:
+    print("fail")
+
+--------------------------------------------------------------------
+21.
+bal=float(input("balance:"))
+wamount=int(input("withdraw amount"))
+
+if wamount <= 0:
+    print("invalid withdraw")
+elif wamount % 100 !=0:
+    print("not multiple of 100")
+elif wamount > bal:
+    print("insufficient balance")
+elif bal - wamount <1000:
+    print("have < 1000 balance")
+else:
+    bal=bal-wamount
+    print("withdraw succesfull")
+    print("remaining amount:",bal)
+
+---------------------------------------------------------------------
+
+22.
+units=int(input("units:"))
+
+if units <=100:
+    bills=units * 2
+elif units <=200:
+    bills=(100*2) + (units-100)*3
+elif units <=300:
+    bills=(100*2) + (100*3) +(units-200)*5
+else:
+    bills=(100*2) + (100*3) + (100*5) + (units-300)*7
+print("bills:",bills)
+
+-------------------------------------------------------------------
+
+23.
+sal=int(input("salary:"))
+exp=int(input("experience:"))
+
+if exp>10:
+    bonus=sal * 0.2
+elif exp >6 and exp < 10:
+    bonus=sal * 0.15
+elif exp > 3 and exp < 5:
+    bonus=sal * 0.1
+elif exp < 3:
+    bonus=sal * 0.5
+else:
+    print("no bonus")
+print("bonus:",bonus)
+finalsalary=sal + bonus
+print("final salary:",finalsalary)
+
+------------------------------------------------------------------------------
+
+24.
+age=int(input("age:"))
+amount=int(input("amount:"))
+if age < 12:
+    dis=amount*0.5
+elif age <=25:
+    dis=amount*0.2
+elif age <=59:
+    print("no discount provide")
+else:
+    dis=amount*0.3
+final=amount-dis
+print("finalllll",final)
+print(dis)
+
+-------------------------------------------------------------------
+
+25.
+y=int(input("year:"))
+
+if (y%400==0):
+    print("leap year")
+elif( y%4==0 and y%100!=0 ):
+    print("leap year")
+else:
+    print("not leap year")
+
+-------------------------------------------------------------------
+    
