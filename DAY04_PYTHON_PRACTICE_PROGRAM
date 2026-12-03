@@ -1,0 +1,130 @@
+19.
+color = input()
+
+if color == "Red":
+  print("Stop")
+elif color == "Yellow":
+  print("Get Ready")
+elif color == "Green":
+  print("Go")
+else:
+  print("Invalid signal")
+
+-----------------------------------------------------------------------------
+
+20.
+total_working_days = int(input())
+present_days = int(input())
+
+percentage = (present_days / total_working_days ) * 100
+
+print(f"Attendance Percentage: {percentage:.2f}%")
+
+if percentage >= 95:
+  print("Excellent Attendance")
+elif percentage >= 85:
+  print("Good Attendance")
+elif percentage >= 75:
+  print("Eligible for Examination")
+else:
+  print("Not Eligible")
+ ------------------------------------------------------------------------------
+
+21.
+ d = float(input())
+
+if d > 500000:
+  r = 0.08
+elif d >= 200000:
+  r = 0.06
+
+elif d >= 50000:
+  r = 0.04
+else:
+  r = 0.02
+intt = (d * r) 
+ma = d + intt
+
+print(f"Annual Interest: Rs. {intt:.2f}")
+print(f"Maturity Amount: Rs. {ma:.2f}")
+
+---------------------------------------------------------------------------------
+
+22.
+n = int(input())
+
+if n >0 :
+  print("Positive")
+elif n < 0:
+  print("Negative")
+else:
+  print("Zero")
+  
+if n % 2 == 0:
+  print("Even")
+else:
+  print("Odd")
+
+-------------------------------------------------------------
+
+23.
+n = int(input())
+if n == 0:
+  print("Empty Tank")
+elif n <=25:
+  print("Low Water")
+elif n <=75:
+  print("Medium Water")
+elif n <=99:
+  print("High Water")
+else:
+  print("Tank Full")
+
+-------------------------------------------------------------
+
+24.
+n = int(input())
+
+if n == 1:
+  print("Plan Price: Rs. 199")
+  print("Daily Data: 1 GB/day")
+  print("Validity: 28 days")
+elif n == 2:
+  print("Plan Price: Rs. 299")
+  print("Daily Data: 2 GB/day")
+  print("Validity: 28 days")
+elif n == 3:
+  print("Plan Price: Rs. 499")
+  print("Daily Data: 3 GB/day")
+  print("Validity: 56 days")
+else:
+  print("Invalid Plan")
+ -----------------------------------------------------------
+
+25.
+n = int(input())
+
+if n <= 2:
+  f = n * 30
+elif n <= 5:
+  f = (2 * 30) + (n - 2) * 50
+else:
+  f = (2 * 30) + (3 * 50) + (n - 5) * 40
+print("Parking Fee: Rs.", f)
+
+-----------------------------------------------------------
+
+26.
+age =int(input())
+if age <=18:
+  print("Not Eligible")
+elif age <= 30:
+  print("Premium: Rs. 5000")
+elif age <= 45:
+  print("Premium: Rs. 7000")
+elif age <= 60:
+  print("Premium: Rs. 10000")
+else:
+  print("Not Eligible")
+
+-----------------------------------------------------------
