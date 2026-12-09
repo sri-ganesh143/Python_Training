@@ -100,3 +100,12 @@ else:
   print("Odd:", *o)
 
 ========================================
+8.Count List Items:
+l = input().split()
+count = 0
+for i in l:
+    count = count + 1
+print(count)
+
+========================================
+9.
