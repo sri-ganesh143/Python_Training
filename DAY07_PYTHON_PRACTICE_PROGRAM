@@ -35,3 +35,24 @@ else:
     print("NOT PLAINDROME")
 
 ====================================================
+4.String Compression
+s = input()
+r = ""
+c = 1
+for i in range(len(s)):
+  if i < len(s)-1 and s[i] == s[i+1]:
+    c = c+1
+  else:
+    r = r + s[i] + str(c)
+    c = 1
+print(r)
+===================================================
+5.Remove Character
+n = input()
+r = input()
+for ch in n:
+  if ch == r:
+    continue
+  print(ch,end="")
+
+===================================================
