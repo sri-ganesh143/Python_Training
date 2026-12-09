@@ -1,0 +1,102 @@
+1.List Access:
+s=int(input())
+l=list(map(int,input().split()))
+i=int(input())
+print(l[i])
+
+=======================================
+2.List Operations:
+s = int(input())
+l=list(map(int,input().split()))
+s1=int(input())
+v,p = map(int,input().split())
+s5=int(input())
+l.append(s1)
+l.insert(p,v)
+l.remove(s5)
+print(*l)
+
+=======================================
+3.Array Editing:
+n = int(input())
+
+arr = list(map(int,input().split()))
+
+o = input().split()
+
+if o[0] == "D":
+  i = int(o[1])
+  arr.pop(i)
+elif o[0] == "U":
+  i = int(o[1])
+  v = int(o[2])
+  arr[i] = v
+  
+if len(arr) == 0:
+  print("EMPTY")
+else:
+  print(*arr)
+
+=========================================
+4.List Arithmetic
+l=list(map(int,input().split()))
+add = 0
+m = 1
+for i in l:
+  add = add + i
+  m = m * i
+  
+print(add)
+print(m)
+
+=========================================
+5.Even Odd Count:
+s=int(input())
+l=list(map(int,input().split()))
+o = 0
+e = 0
+for i in l:
+  if i % 2 == 0:
+    e = e + 1
+  else:
+    o = o + 1 
+print(e,o,end=" ")
+
+========================================
+6.Sign Counts:
+s=int(input())
+l=list(map(int,input().split()))
+p =0
+n =0
+z =0
+for i in l:
+  if i > 0:
+    p = p+1
+  elif i < 0:
+    n = n + 1
+  else:
+    z = z + 1
+print(p,n,z,end=" ")
+
+=========================================
+7.Even sum and Odd sum:
+s=int(input())
+l=list(map(int,input().split()))
+o = []
+e = []
+for i in l:
+  if i % 2 == 0:
+    e.append(i)
+
+  else:
+     o.append(i)
+if len(e) == 0:
+  print("Even: NONE")
+else:
+  print("Even:", *e)
+if len(o) == 0:
+  print("Odd: NONE")
+else:
+  print("Odd:", *o)
+
+========================================
