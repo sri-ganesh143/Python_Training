@@ -1,1 +1,91 @@
+1.Manual List Sort:
+n = int(input())
+a = list(map(int, input().split()))
+for i in range(n):
+  for j in range(n-1):
+    if a[j] > a[j+1]:
+      a[j], a[j+1] = a[j+1], a[j]
+print(*a)
+
+===========================================
+2.Unique List:
+n = int(input())
+a = list(map(int, input().split()))
+b = []
+for i in a:
+  if i not in b:
+    b.append(i)
+print(*b)
+
+==========================================
+3.Adjacent Swap:
+n = int(input())
+a = list(map(int, input().split()))
+for i in range(0, n-1, 2):
+  a[i], a[i+1] = a[i+1], a[i]
+print(*a)
+
+=========================================
+4.Odd Position Swaps:
+n = int(input())
+a = list(map(int, input().split()))
+for i in range(1, n, 2):
+    a[i-1], a[i] = a[i], a[i-1]
+print(*a)
+
+========================================
+5.Element Frequencies:
+n = int(input())
+a = list(map(int, input().split()))
+b = []
+for i in a:
+  if i not in b:
+      count = 0
+      for j in a:
+        if i == j:
+          count = count + 1
+      print(i, "-", count, "times")
+      b.append(i)
+
+======================================
+6.Rotate List::
+n = int(input())
+a = list(map(int, input().split()))
+k = int(input())
+
+k = k % n
+b = a[n-k:] + a[:n-k]
+print(b)
+
+======================================
+7.Tuple Palindrome:
+n = int(input())
+a = tuple(map(int, input().split()))
+if a == a[::-1]:
+  print("YES")
+else:
+  print("NO")
+
+=====================================
+8.Print a Matrix:
+r, c = map(int, input().split())
+a = []
+for i in range(r):
+  row = list(map(int, input().split()))
+  a.append(row)
+for i in range(r):
+  print(*a[i])
+
+======================================
+9.Rotate List:
+n = int(input())
+a = list(map(int, input().split()))
+k = int(input())
+
+k = k % n
+b = a[n-k:] + a[:n-k]
+print(b)
+
+=====================================  
+
 
