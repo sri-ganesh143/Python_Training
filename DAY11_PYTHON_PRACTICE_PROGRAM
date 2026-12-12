@@ -1,0 +1,57 @@
+1.Prime Check :
+def prime(n) :
+  count=0
+  for i in range(1,n+1):
+    if n % i == 0 :
+      count+=1 
+  if count==2:
+    print("yes")
+
+  else :
+    print("no")
+num1,num2=map(int,input().split())
+prime(num1)
+prime(num2)
+
+===================================================
+2.Twisted Prime:
+def prime(n) :
+  count=0
+  for i in range(1,n+1):
+    if n % i == 0 :
+      count+=1
+  if count==2:
+    return True
+  else :
+    return False
+def reverse(n):
+  rev=0
+  while n>0 :
+    last=n%10
+    rev = rev * 10 + last 
+    n=n//10
+  return rev
+n = int(input())
+if prime(n) and prime(reverse(n)):
+  print("YES")
+else :
+  print("NO")
+
+===================================================
+3.Even Digit Counter:
+def ev(n):
+  n = abs(n)
+  c = 0
+  if n == 0:
+    return 1
+  while n > 0:
+    r = n % 10
+    if r % 2 == 0:
+      c +=1
+    n = n // 10
+  return c
+a,b,c = map(int,input().split())
+print(ev(a),ev(b),ev(c))
+
+===================================================
+4.Armstrong Number:
